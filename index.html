@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <link rel="stylesheet" href="style.css"/>
+    </head>
+<body>
+    <div class="app-container">
+        <div id="start-screen" class="screen">
+            <!-- Завдання 1 - Наповнення HTML -->
+            <h2>Smart Quiz</h2>
+            <p class="record"> Рекорд: <span class="r">0</span> </p>
+<label for="difficulty">Складність: </label>
+<select id="difficulty" name="difficulty">
+<option value="easy">Easy</option>
+<option value="medium">Medium</option>
+<option value="hard">Hard</option>
+</select>
+            <button id="start-btn">Почати</button>
+        </div>
+
+        <div id="quiz-screen" class="screen hide ">
+            <!-- Блок з таймером та балами -->
+            <div class="header">
+                <span id="timer">Час: 15</span>
+                <span id="score-display">Бали: 0</span>
+            </div>
+            <h2 id="question-text">Запитання 1</h2>
+            <div id="answers-container">
+            </div>
+        </div>
+
+        <div id="result-screen" class="screen hide">
+            <!-- Блок з результатом -->
+            <h2>Квіз завершено!</h2>
+            <p class="result-text"></p>
+            <button id="restart-btn">Спробувати ще</button>
+        </div>
+    </div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
